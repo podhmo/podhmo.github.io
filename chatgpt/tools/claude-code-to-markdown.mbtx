@@ -1,4 +1,4 @@
-///|
+---
 import {
   "moonbitlang/core/argparse",
   "moonbitlang/core/env",
@@ -6,6 +6,7 @@ import {
   "moonbitlang/x@0.5.5/fs",
   "moonbitlang/x@0.5.5/sys",
 }
+---
 
 ///|
 /// Claude Code の会話ログ (JSONL) を markdown に変換する

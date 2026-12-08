@@ -1,10 +1,11 @@
-///|
+---
 import {
   "moonbitlang/core/env",
   "moonbitlang/x@0.5.5/fs",
   "moonbitlang/x@0.5.5/path",
   "moonbitlang/x@0.5.5/sys",
 }
+---
 
 ///|
 const TRIGGER_WORD_GENERATE : String = "##SCAFFOLD_GENERATE##"

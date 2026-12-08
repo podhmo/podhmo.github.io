@@ -1,4 +1,4 @@
-///|
+---
 import {
   "moonbitlang/core/argparse",
   "moonbitlang/core/env",
@@ -6,6 +6,7 @@ import {
   "moonbitlang/x@0.5.5/fs",
   "moonbitlang/x@0.5.5/sys",
 }
+---
 
 ///|
 /// Google AI Studio の対話履歴 (JSON) を markdown に変換する
